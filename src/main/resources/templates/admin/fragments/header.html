@@ -1,0 +1,22 @@
+<header th:fragment="header" class="bg-white shadow-sm border-bottom" style="padding: 1rem 2rem;">
+    <div class="d-flex align-items-center justify-content-between">
+        <div class="d-flex align-items-center">
+            <div class="avatar-container me-3">
+                <img th:src="@{/img/avatar.jpg}" alt="Avatar" 
+                     class="rounded-circle border border-3 border-primary" 
+                     style="width: 60px; height: 60px; object-fit: cover;">
+            </div>
+            <div>
+                <h2 class="mb-0 text-primary fw-bold">
+                    <i class="fas fa-layer-group me-2"></i>Category Management
+                </h2>
+                <p class="mb-0 text-muted small">Quản lý danh mục sản phẩm</p>
+            </div>
+        </div>
+        <div class="d-flex align-items-center">
+            <div class="badge bg-primary-subtle text-primary px-3 py-2 rounded-pill">
+                <i class="fas fa-user-shield me-1"></i>Admin Panel
+            </div>
+        </div>
+    </div>
+</header>
